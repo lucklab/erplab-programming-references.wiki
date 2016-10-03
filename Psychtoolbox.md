@@ -28,8 +28,8 @@ This will add this PTB path to your Matlab path, so that only that declared vers
 The Matlab function ```ptb_path_check``` can be found [here](https://github.com/lucklab/erplab-programming-references/tree/master/Psychtoolbox) (right-click on ptb_path_check.m, save-as).
 
 For each computer, Psychtoolbox should be installed by:
-- First, install as normal by running[DownloadPsychtoolbox.m](https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/master/Psychtoolbox/DownloadPsychtoolbox.m)
-- Do not delete any folders. **Copy** the PTB install folder to:
+- First, install as normal by running [DownloadPsychtoolbox.m](https://raw.github.com/Psychtoolbox-3/Psychtoolbox-3/master/Psychtoolbox/DownloadPsychtoolbox.m)
+- Do not delete any folders. **Copy** the PTB install folder a shared version-specific folder, like:
 
 MAC:
 /Users/Shared/toolboxes/PTB_3012/Psychtoolbox
