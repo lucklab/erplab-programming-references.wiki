@@ -45,6 +45,9 @@ ptb_path_check('/Users/Shared/toolboxes/PTB_3012/Psychtoolbox')
 ```
 
 
-
+Confirm that Psychtoolbox and PsychJava are working correctly by running:
+```matlab
+GetCharTest
+```
 
 Ask Andrew if you have any problem with Psychtoolbox paths or installations.
