@@ -51,3 +51,7 @@ GetCharTest
 ```
 
 Ask Andrew if you have any problem with Psychtoolbox paths or installations.
+
+## Other PTB tips
+- If using Mac, ensure the [the kernel driver](http://docs.psychtoolbox.org/PsychtoolboxKernelDriver) is installed for precise timing.
+- KbCheck is often better to use than GetChar for precise timing. 
