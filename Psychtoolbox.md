@@ -2,7 +2,7 @@
 
 ## Basic usage
 
-For basic use, please run this command at the start of your script:
+For basic use, please run this command at the start of your presentation script:
 
 ```matlab
 ptb_path_check('/Users/Shared/toolboxes/PTB_3012/Psychtoolbox')
