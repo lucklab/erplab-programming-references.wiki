@@ -8,7 +8,7 @@ For basic use, please run this command at the start of your presentation script:
 ptb_path_check('/Users/Shared/toolboxes/PTB_3012/Psychtoolbox')
 ```
 
-If that returns any error, check that PTB is indeed installed correctly. Get this function by [downloading it here](https://github.com/lucklab/erplab-programming-references/releases/download/v1.0/ptb_path_check.zip) and then place ptb_path_check.m somewhere in your Matlab path.
+If that returns any error, check that PTB is indeed installed correctly. Get this function by [downloading it here](https://github.com/lucklab/erplab-programming-references/releases/download/v1.0/ptb_path_check.m.zip) and then place ptb_path_check.m somewhere in your Matlab path.
 
 ## Installation and Matlab path
 When using Psychtoolbox, be wary of running it from the default install path. Someone else installing a new version could interfere with your experiment.
