@@ -1,4 +1,4 @@
-Here, you will get insight into "the bests part about science".
+Here, you will get insight into "the best parts about science".
 
 In true Dante format:
 1. Science tries to solve the nature of things. 
